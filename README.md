@@ -1,85 +1,122 @@
-# Retail Store Performance Analysis | Microsoft Excel
+# Employee Attrition & HR Analytics Dashboard | Power BI
 
 ## Project Overview
-The **Retail Store Performance Analysis** project focuses on analyzing retail transaction data using Microsoft Excel to evaluate business performance, identify revenue trends, and generate actionable business insights.
 
-The project uses 250 sample retail transactions to understand product performance, category-wise revenue, monthly sales trends, and key business metrics.
+The Employee Attrition & HR Analytics Dashboard is a Business Intelligence project developed using Microsoft Power BI. The project focuses on analyzing employee data, understanding workforce demographics, tracking employee attrition, and identifying factors that influence employee turnover.
+
+The dashboard helps HR teams monitor workforce performance, evaluate employee satisfaction, and gain insights to support better employee retention and workforce planning decisions.
 
 ## Project Objectives
-- Analyze retail sales and revenue performance.
-- Identify the highest revenue-generating products.
-- Evaluate category-wise sales performance.
-- Identify the best-performing month.
-- Calculate important business KPIs.
-- Present findings through an interactive and professional business summary.
+
+- Analyze employee attrition patterns across departments.
+- Understand workforce demographics and employee distribution.
+- Monitor average salary and employee experience.
+- Evaluate employee satisfaction and work-life balance.
+- Identify relationships between overtime and employee attrition.
+- Develop an interactive HR dashboard for data-driven decision-making.
 
 ## Dataset Information
-- Dataset: Retail Transaction Data
-- Records: 250 sample transactions
-- Tool: Microsoft Excel
+
+The project uses sample employee HR data containing the following fields:
+
+- Employee ID
+- Age
+- Gender
+- Department
+- Salary
+- Experience
+- Performance Rating
+- Attrition Status
+- Work-Life Balance
+- Satisfaction Score
+- Overtime
 
 ## Key Features
-- Data organization and preparation.
-- Revenue calculations using Excel formulas.
-- Average Transaction Value calculation.
-- Product-wise revenue analysis.
-- Category-wise performance analysis.
-- Monthly revenue analysis.
-- Top-performing product identification.
-- PivotTables and charts for visualization.
-- One-page Business Summary.
+
+- Employee attrition analysis.
+- Department-wise attrition analysis.
+- Gender distribution analysis.
+- Salary and experience analysis.
+- Employee satisfaction monitoring.
+- Performance and satisfaction comparison.
+- Overtime impact analysis.
+- Interactive dashboard filters and slicers.
 
 ## Technologies Used
-- Microsoft Excel
-- Excel Formulas
-- PivotTables
-- Charts and Data Visualization
-- Data Analysis and Reporting
+
+- Microsoft Power BI
+- Microsoft Excel / CSV
+- Power Query for data preparation
+- DAX for KPI calculations
+- Power BI Data Visualization
 
 ## Implementation Process
 
-**Step 1: Data Collection**
-Created and organized a dataset containing 250 sample retail transactions.
+### Step 1: Data Collection
+Prepared employee HR data containing demographic, salary, experience, performance, satisfaction, and attrition information.
 
-**Step 2: Data Preparation**
-Structured the transaction data and prepared it for analysis.
+### Step 2: Data Cleaning and Preparation
+- Removed duplicate employee records.
+- Handled missing values.
+- Standardized categorical values.
+- Prepared attrition status for analysis.
+- Validated numerical fields.
 
-**Step 3: Data Analysis**
-Used Excel formulas and PivotTables to calculate revenue, average transaction value, and product and category performance.
+### Step 3: KPI Calculation
+Calculated important HR metrics, including:
 
-**Step 4: Data Visualization**
-Created charts to present sales trends, product performance, and monthly revenue.
+- Attrition Rate
+- Average Salary
+- Average Experience
+- Satisfaction Index
+- Department-wise Attrition
 
-**Step 5: Business Summary**
-Prepared a one-page business summary highlighting important KPIs and business insights.
+### Step 4: Dashboard Development
+Created Power BI visualizations to analyze employee data:
 
-## Key Results
+- KPI Cards
+- Department-wise Attrition Bar Chart
+- Gender Distribution Pie Chart
+- Experience and Attrition Analysis
+- Performance vs Satisfaction Analysis
+- Interactive Slicers for Department, Gender, and Overtime
 
-| Business Metric | Result |
-|---|---:|
-| Total Revenue | ₹6,98,593.60 |
-| Average Transaction Value | ₹2,794.37 |
-| Best Performing Month | November |
-| November Revenue | ₹99,955.10 |
-| Top Revenue-Generating Product | Air Fryer |
+### Step 5: HR Insights
+Analyzed workforce patterns to understand possible reasons behind employee turnover.
+
+The analysis can help HR teams identify areas requiring compensation reviews, workload improvements, and employee engagement initiatives.
 
 ## Working Output
-The completed Excel workbook includes:
-- Retail transaction dataset
-- Formula-based calculations
-- PivotTables
-- Revenue and performance charts
-- Business Summary report
+
+The final Power BI dashboard provides an interactive overview of employee workforce information and attrition patterns.
+
+It enables users to explore HR data through visual reports and interactive filters, making workforce analysis easier and more effective.
+
+## Business Applications
+
+- Employee Retention Analysis
+- Workforce Planning
+- HR Performance Monitoring
+- Employee Engagement Analysis
+- Attrition Management
+- Data-Driven HR Decision-Making
 
 ## Learning Outcomes
-- Practical experience in Excel-based data analysis.
-- Understanding of retail business KPIs.
-- Data cleaning and organization.
-- Revenue and product performance analysis.
-- Creating business reports and visualizations.
-- Translating raw data into meaningful insights.
+
+Through this project, I gained practical experience in:
+
+- Working with HR datasets.
+- Data cleaning and transformation.
+- Creating calculated measures using DAX.
+- Designing interactive Power BI dashboards.
+- Developing and monitoring business KPIs.
+- Analyzing workforce trends.
+- Presenting business insights through data visualization.
 
 ## Conclusion
-This project demonstrates how Microsoft Excel can be used to transform raw retail transaction data into meaningful business insights. The analysis helps identify revenue patterns, top-performing products, and opportunities for better business decision-making.
 
-**Project Category:** Business Analytics | Retail Analytics | Data Analysis
+This project demonstrates how Power BI can transform employee data into meaningful HR insights. By analyzing attrition, salary, experience, satisfaction, and workforce demographics, the dashboard supports better understanding of employee turnover and helps organizations make informed HR decisions.
+
+**Project Domain:** Human Resources Analytics | Business Intelligence | Data Analytics
+
+**Developed Using:** Microsoft Power BI
